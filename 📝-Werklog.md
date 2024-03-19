@@ -11,3 +11,28 @@ Ook hebben we gezamenlijk een schets gemaakt hoe we data kunnen posten en welke 
 <img width="662" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/05634a17-1fa6-411c-b32e-1c10e6d17df0">
 
 # 📅 18-03-2024 | Wireflow
+
+Vandaag heb ik een wireflow gemaakt voor mijn form die ik deze opdracht ga bouwen. Ik leg hierin stap voor stap uit hoe het moet gaan werken.
+
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/55ba0811-2670-4a4d-8339-cb731c82f2a4)
+
+# 📅 18-03-2024 | UML Diagram
+
+Ook heb ik vandaag een UML diagram gemaakt voor alle pagina's. Ik weet nog niet of ik ze allemaal ga kunnen bouwen deze opdracht, maar dit is in ieder geval hoe het hele project eruit hoort te zien. Ook heb ik wat psuedo code geschreven die ik ga gebruiken in de server/ejs bestanden.
+
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/f55c366d-1bbe-4eeb-86d8-2bfb048776b6)
+
+# 📅 18-03-2024 | Breakdown schets
+
+Ook heb ik nog een breakdown schets gemaakt voor de contact form, het is natuurlijk een redelijk simpel iets om te bouwen maar toch fijn om even te doen.
+
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/7a631f12-ba75-4055-a923-472f0b70211d)
+
+# 📅 19-03-2024 | Bouwen partials
+
+Ik ben vandaag begonnen met het mobile first bouwen van de partials. Hiervoor heb ik gebruik gemaakt van een codepen voor het hamburger menu. Ik ben helaas de link kwijt dus kan hem (nog) niet linken. >.<
+
+Het eindresultaat: <br>
+<img height="662" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/fe053e57-3459-4130-bc8b-81fcd1f53344">
+
+
