@@ -10,9 +10,9 @@ Ook hebben we gezamenlijk een schets gemaakt hoe we data kunnen posten en welke 
 
 <img width="662" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/05634a17-1fa6-411c-b32e-1c10e6d17df0">
 
-# 📅 18-03-2024 | Wireflow
+# 📅 18-03-2024 | Wireflow Succes State
 
-Vandaag heb ik een wireflow gemaakt voor mijn form die ik deze opdracht ga bouwen. Ik leg hierin stap voor stap uit hoe het moet gaan werken.
+Vandaag heb ik een wireflow gemaakt (succes state) voor mijn form die ik deze opdracht ga bouwen. Ik leg hierin stap voor stap uit hoe het moet gaan werken.
 
 ![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/55ba0811-2670-4a4d-8339-cb731c82f2a4)
 
@@ -40,4 +40,8 @@ Op PC is het natuurlijk geen hamburger menu maar gewoon uitgevouwd!
 
 ![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/aeb8625b-3782-4181-9dc2-277cce72bcbb)
 
-# 📅 20-03-2024 |
+# 📅 20-03-2024 | Wireflow Error State
+
+Vandaag heb ik een wireflow gemaakt voor een error state.
+
+# 📅 20-03-2024 | Bouwen landing page
