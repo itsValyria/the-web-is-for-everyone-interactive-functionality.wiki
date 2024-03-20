@@ -55,5 +55,5 @@ Omdat ik de vorige keer in de knoop kwam met het bouwen van de landing page, heb
 
 # 📅 20-03-2024 | Bouwen landing page
 
-Ik ben vandaag begonnen met het mobile first bouwen van de landing page. Ik heb daarin de feedback mee genomen van de vorige keer, namelijk om meer content op de main page te hebben.
+Ik ben vandaag begonnen met het mobile first bouwen van de landing page. Ik heb daarin de feedback mee genomen van de vorige keer, namelijk om meer content op de main page te hebben. Links is mobile en rechts is PC.
 
