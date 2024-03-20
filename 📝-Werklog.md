@@ -50,7 +50,7 @@ Vandaag heb ik een wireflow gemaakt voor een error state. Dit zorgt ervoor dat e
 
 Omdat ik de vorige keer in de knoop kwam met het bouwen van de landing page, heb ik dit keer een uitgebreide schets ervoor gemaakt, zodat ik meer een plan heb wat ik wil doen.
 
-<img width="320" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/032056e3-654c-4096-aabe-cbd3aa7eb465">
+<img width="320" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/2164ce7d-b463-4724-b4c6-5b98070c4050">
 <img width="560" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/ef2b98c8-1945-4440-a0f5-85fffe76e028">
 
 # 📅 20-03-2024 | Bouwen landing page
