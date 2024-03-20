@@ -42,6 +42,17 @@ Op PC is het natuurlijk geen hamburger menu maar gewoon uitgevouwd!
 
 # 📅 20-03-2024 | Wireflow Error State
 
-Vandaag heb ik een wireflow gemaakt voor een error state.
+Vandaag heb ik een wireflow gemaakt voor een error state. Dit zorgt ervoor dat er duidelijk aangegeven wordt wat er niet goed is gegaan, zodat je je fouten kan corrigeren en alsnog een succes state kan bereiken.
+
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/fbec54cc-4bae-44fe-84e6-7949f1c3c1c0)
+
+# 📅 20-03-2024 | Schetsen landing page
+
+Omdat ik de vorige keer in de knoop kwam met het bouwen van de landing page, heb ik dit keer een uitgebreide schets ervoor gemaakt, zodat ik meer een plan heb wat ik wil doen.
+
+
 
 # 📅 20-03-2024 | Bouwen landing page
+
+Ik ben vandaag begonnen met het mobile first bouwen van de landing page. Ik heb daarin de feedback mee genomen van de vorige keer, namelijk om meer content op de main page te hebben.
+
