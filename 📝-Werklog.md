@@ -57,8 +57,55 @@ Omdat ik de vorige keer in de knoop kwam met het bouwen van de landing page, heb
 
 Ik ben vandaag begonnen met het mobile first bouwen van de landing page. Ik heb daarin de feedback mee genomen van de vorige keer, namelijk om meer content op de main page te hebben.
 
-Dit is het eindresultaat:
+Dit is het eindresultaat: <br>
+![Recording2024-03-21at10 53 131-ezgif com-resize](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/6b616806-3eef-41c8-be8a-45571208b18e)
 
 # 📅 21-03-2024 | Bouwen initiatief aanmelden page
 
+Ook heb ik de initiatief aanmelden page gemaakt, dit bestaat uit een form. Deze form heeft alle gegevens die nodig zijn voor de API.
+
+Dit is het eindresultaat: <br>
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/1397135b-61fb-4f3d-b559-3802671f753f)
+
+
 # 📅 21-03-2024 | Lokaal posten initiatief page
+
+Ook heb ik gezorgd dat je een initiatief kan aanmelden. Omdat ik nog geen endpoint heb voor de API, werkt dit tot nu toe alleen nog lokaal. Ik heb hiervoor de code in de server.js aangepast. Ik heb namelijk ervoor gezorgd dat alle data uit de form als object toegevoegd wordt aan de array die ik uit de API ophaal, namelijk ```all_advertisements_data```.
+
+```js
+// POST route om data van het formulier te handlen
+app.post('/service-aanmelden', function (request, response) {
+  const formData = request.body;
+
+  // Maak een nieuw object met formData
+  const newAdvertisement = {
+    name: formData.name,
+    surname: formData.surname,
+    email: formData.email,
+    contact: formData.contact,
+    title: formData.title,
+    short_description: formData.short_description,
+    long_description: formData.long_description,
+    location: formData.location,
+    neighbourhood: formData.neighbourhood,
+    start_date: formData.start_date,
+    end_date: formData.end_date,
+    start_time: formData.start_time,
+    end_time: formData.end_time,
+    image: formData.image
+  };
+
+  // Push het nieuwe object naar het all_advertisements_data array
+  all_advertisements_data.push(newAdvertisement);
+
+  // Redirect naar de gelukt pagina
+  response.redirect('/service-aanmelden-gelukt');
+});
+```
+
+# 📅 21-03-2024 | Bouwen overzicht page
+
+Ook heb ik de overzicht pagina vandaag gebouwd. For some reason krijg ik de ```zelf iets plaatsen``` button echt helemaal niet aan de rechter kant, wat ik ook probeer. Hier wil ik dus later naar kijken. Verder is de pagina volledig responsive.
+
+Dit is het eindresultaat: <br>
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/3b292d13-5515-4abe-a032-cf2781043cf3)
