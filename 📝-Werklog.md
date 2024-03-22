@@ -109,3 +109,37 @@ Ook heb ik de overzicht pagina vandaag gebouwd. For some reason krijg ik de ```z
 
 Dit is het eindresultaat: <br>
 ![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/3b292d13-5515-4abe-a032-cf2781043cf3)
+
+# 📅 22-03-2024 | Toevoegen initiatief detail pagina
+
+Om de detail pagina ook werkend te maken voor zelf gepostte initiatieven, moest ik ervoor zorgen dat deze een ID mee kreeg wat automatisch oploopt, hiervoor heb ik de volgende code geschreven:
+
+```js
+// Counter voor het ID van de services
+let idCounter = all_advertisements_data.length;
+
+// Maak een GET route voor een detail pagina
+app.get('/service/:id', function (request, response) {
+  response.render('service', { services: all_advertisements_data });
+});
+
+// Maak een nieuw object met formData
+const newAdvertisement = {
+  id: ++idCounter, // Verhoog de ID count
+  name: formData.name,
+  surname: formData.surname,
+  email: formData.email,
+  contact: formData.contact,
+  title: formData.title,
+  short_description: formData.short_description,
+  long_description: formData.long_description,
+  location: formData.location,
+  neighbourhood: formData.neighbourhood,
+  start_date: formData.start_date,
+  end_date: formData.end_date,
+  start_time: formData.start_time,
+  end_time: formData.end_time,
+};
+
+Nu werkt de detail pagina zowel met de data uit de API, als de data die lokaal via de website toe gevoegd wordt.
+```
