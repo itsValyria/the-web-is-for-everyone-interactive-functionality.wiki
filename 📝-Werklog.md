@@ -140,6 +140,6 @@ const newAdvertisement = {
   start_time: formData.start_time,
   end_time: formData.end_time,
 };
+```
 
 Nu werkt de detail pagina zowel met de data uit de API, als de data die lokaal via de website toe gevoegd wordt.
-```
