@@ -143,3 +143,34 @@ const newAdvertisement = {
 ```
 
 Nu werkt de detail pagina zowel met de data uit de API, als de data die lokaal via de website toe gevoegd wordt.
+
+# 📅 22-03-2024 | Code & Design review met Joost
+
+Vandaag hebben Yu-Jing, Jesse, Lisa en ik een code en design review gehad met Joost. Hier heb ik de volgende feedback punten uit gehad:
+
+* Service aanmelden in url -> initiatief aanmelden van maken
+* Misschien een pop-up op de overzicht pagina als succes page ipv een aparte pagina?
+* Je hebt een goede active/focus state bij je form!
+* Je form states als volgende stap!
+* Let op je HTML structuur, form <fieldset> ipv sections,  <p> is ook oke, & <legend> voor heading van fieldset.
+
+Naar aanleiding van deze feedback heb ik de form aangepast! Jeej! Hier een kort voorbeeld:
+
+```html
+    <!-- Contact Gegevens -->
+   <fieldset class="flex">
+      <legend>Contact gegevens</legend>
+      <p class="flex column">
+        <label for="name">Voornaam<span>*</span></label>
+        <input type="text" id="name" name="name" required>
+      </p>
+      <p class="flex column">
+        <label for="surname">Achternaam<span>*</span></label>
+        <input type="text" id="surname" name="surname" required>
+      </p>
+      <p>
+        <label for="email">E-mail<span>*</span></label>
+        <input type="text" id="email" name="email" required>
+      </p>
+    </fieldset>
+```
