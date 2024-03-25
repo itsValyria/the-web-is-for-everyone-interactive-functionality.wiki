@@ -174,3 +174,57 @@ Naar aanleiding van deze feedback heb ik de form aangepast! Jeej! Hier een kort 
       </p>
     </fieldset>
 ```
+
+# 📅 24-03-2024 | Leesbare URL door middel van slug
+
+Omdat elk initiatief nu in de link een ID weergeeft, is het lastig om alleen aan de url te zien om welk initiatief het gaat. Daarom heb ik gekeken naar ```slugify``` 
+
+Dit heb ik gedaan door de volgende code toe te voegen aan de ```server.js```: <br>
+```js
+// Zorg ervoor dat de URL leesbaar is door de titel te weergeven in plaats van het ID
+all_advertisements_data.forEach(service => {
+  service.slug = slugify(service.title, { lower: true });
+});
+```
+
+En dan zie je dus dit in je url: <br>
+<img width="635" alt="Screenshot 2024-03-25 at 11 26 51" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/1eedb2f0-8096-4213-870c-5b988a14d9cc">
+
+# 📅 25-03-2024 | Analyse CanIUse.com
+
+Vandaag moeten we naar aanleiding van het college onze HTML elementen en attributes invoeren in CanIUse.com en 5 hiervan uit kiezen om te presenteren aanstaande woensdag.
+
+### 1. <fieldset> <br>
+Voor mijn form gebruik ik de ```<fieldset>``` element. Zoals hier onder te zien is deze door alle browsers ondersteund, jeej!
+
+<img width="1182" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/801dd648-df35-4071-a16f-6d12f9bcfa6f">
+
+### 2. <legend> <br>
+Voor mijn form gebruik ik ook de ```<legend>``` element. Zoals hier onder te zien is deze door alle browsers ondersteund, jeej!
+
+<img width="1182" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/7ddd44e1-01fd-488f-8ba5-512885e76a5d">
+
+### 3. <input type="radio"> <br>
+Voor mijn form gebruik ik ook de ```type="radio"``` attribute. Zoals hier onder te zien is deze door alle browsers ondersteund, jeej!
+
+<img width="1182" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/85454733-ffa1-4e9b-a771-050e36cabdfa">
+
+### 4.<input type="email"> <br>
+Voor mijn form gebruik ik ook de ```type="email"``` attribute. Zoals hier onder te zien is deze door alle browsers ondersteund, jeej!
+
+<img width="1182" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/ddcec898-15fe-41f9-b5e7-2657f4c602bd">
+
+
+### 5. <input type="file"> <br>
+Voor mijn form gebruik ik ook de ```type="file"``` attribute. Zoals hier onder te zien is deze door alle browsers ondersteund, jeej!
+
+<img width="1182" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/24ae7473-ffca-4d4c-98f9-56e76c0388b1">
+
+# 📅 25-03-2024 | Slugify the URL voor zelf geposte initiatieven
+
+Helaas ben ik er achter gekomen dat de slug functie niet werkt voor zelf geposte initiatieven middels het contact form. Dit kwam omdat de slug maar één keer gegenereerd werd met de huidige code, bij het opstarten van de server. Ik heb dit opgelost door de volgende code toe te voegen aan de POST method:
+
+```js
+// Genereer een slug voor de nieuwe advertentie
+newAdvertisement.slug = slugify(formData.title, { lower: true });
+```
