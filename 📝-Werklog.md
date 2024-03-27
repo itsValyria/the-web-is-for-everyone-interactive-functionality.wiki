@@ -232,3 +232,9 @@ newAdvertisement.slug = slugify(formData.title, { lower: true });
 # 📅 27-03-2024 | Form validation
 
 Om te zorgen dat het formulier duidelijke feedback geeft, heb ik gekeen naar form validation.
+
+Bij een geldig veld, word de achtergrond en de rand groen.
+<img width="972" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/37444f9e-66a8-4e61-aee1-e9392c87cf99">
+
+Als je een veld in focus hebt, maar hij is nog niet valid, dan is hij rood.
+<img width="972" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/925ff7ce-c5f8-4ad0-8a2e-ad9e38005fa5">
