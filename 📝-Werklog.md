@@ -228,3 +228,7 @@ Helaas ben ik er achter gekomen dat de slug functie niet werkt voor zelf geposte
 // Genereer een slug voor de nieuwe advertentie
 newAdvertisement.slug = slugify(formData.title, { lower: true });
 ```
+
+# 📅 27-03-2024 | Form validation
+
+Om te zorgen dat het formulier duidelijke feedback geeft, heb ik gekeen naar form validation.
