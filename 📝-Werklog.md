@@ -238,3 +238,7 @@ Bij een geldig veld, word de achtergrond en de rand groen.
 
 Als je een veld in focus hebt, maar hij is nog niet valid, dan is hij rood.
 <img width="972" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/925ff7ce-c5f8-4ad0-8a2e-ad9e38005fa5">
+
+# 📅 02-04-2024 | Schets Detail Pagina
+
+# 📅 02-04-2024 | Bouwen Detail Pagina
