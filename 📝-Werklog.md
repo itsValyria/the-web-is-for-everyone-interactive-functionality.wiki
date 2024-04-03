@@ -14,9 +14,6 @@ Ook hebben we gezamenlijk een schets gemaakt hoe we data kunnen posten en welke 
 
 Vandaag heb ik een wireflow gemaakt (succes state) voor mijn form die ik deze opdracht ga bouwen. Ik leg hierin stap voor stap uit hoe het moet gaan werken.
 
-![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/fe242dde-3f9f-441b-a1f0-277c1ed6c980)
-
-
 ![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/55ba0811-2670-4a4d-8339-cb731c82f2a4)
 
 # 📅 18-03-2024 | UML Diagram
@@ -248,8 +245,20 @@ Ik heb vandaag een schets gemaakt voor de detail pagina van elke service/initiat
 
 ![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/e83fea22-2a64-4373-acba-fe9383bc918a)
 
-# 📅 02-04-2024 | Bouwen Detail Pagina
+# 📅 03-04-2024 | Bouwen Detail Pagina
 
 Vandaag heb ik de pagina de detail pagina van elke service/initiatief gebouwd, het is iets anders geworden dan in de schets maar de essentie is hetzelfde!
 
-### Dit is het eindresultaat:
+### Dit is het eindresultaat: <br>
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/fe242dde-3f9f-441b-a1f0-277c1ed6c980)
+
+# 📅 03-04-2024 | Live zetten site op Render.com
+
+Ik heb mijn site [live](https://the-web-is-for-everyone-interactive-vwv4.onrender.com/) gezet op render.com, zodat iedereen deze kan bekijken. 
+
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/1fde8d81-ed3d-4224-bb6d-bfd06276bc9d)
+
+
+# 📅 03-04-2024 | Testen site op telefoon, Firefox en Chrome
+
+# 📅 03-04-2024 | Lighthouse test
