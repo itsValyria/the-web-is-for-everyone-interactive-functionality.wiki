@@ -28,3 +28,9 @@ Omdat ik de vorige keer in de knoop kwam met het bouwen van de landing page, heb
 
 <img width="420" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/2164ce7d-b463-4724-b4c6-5b98070c4050">
 <img width="420" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/ef2b98c8-1945-4440-a0f5-85fffe76e028"> 
+
+# 📅 02-04-2024 | Schets Detail Pagina
+
+Ik heb vandaag een schets gemaakt voor de detail pagina van elke service/initiatief!
+
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/e83fea22-2a64-4373-acba-fe9383bc918a)
