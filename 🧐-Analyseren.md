@@ -39,3 +39,44 @@ Voor mijn form gebruik ik ook de ```type="email"``` attribute. Zoals hier onder 
 Voor mijn form gebruik ik ook de ```type="file"``` attribute. Zoals hier onder te zien is deze door alle browsers ondersteund, jeej!
 
 <img width="1182" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/24ae7473-ffca-4d4c-98f9-56e76c0388b1">
+
+# 📅 03-04-2024 | Pincipes en conventies
+
+### Deze sprint heb ik de volgende principes gevolgd: <br>
+1. **Mobile first:** Elke pagina bouw ik eerst voor mobiel, en vergroot ik daarna voor Tablet, Laptop en PC. Ik heb hiervoor deze media queries gebruikt.
+
+```css
+@media screen and (min-width: 768px) {}
+@media screen and (min-width: 1099px) {}
+@media screen and (min-width: 1599px) {}
+@media screen and (min-width: 1799px) {}
+```
+
+2. **Accessibility (WCAG)**: <br>
+Ik heb gelet op accessibility door bijvoorbeeld een prefers-contrast:more media query te gebruiken, zodat falende kleuren goed leesbaar worden voor mensen met slecht zicht.
+
+```css
+@media (prefers-contrast: more) {
+  :root {
+    --primary--green-accent: #2e7c46;
+  };
+}
+```
+
+3. **UI States**: <br>
+Ik heb verschillende UI states toegevoegd zodat het duidelijk is of je wel of niet goed bezig bent in het formulier wat je invult, zie voor meer informatie [hier](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/wiki/%F0%9F%A7%90-Analyseren/_edit). Ik heb dit gedaan door input invalid en input valid te stylen.
+
+```css
+input:valid {
+  border-color: var(--primary--green-accent);
+  background: var(--light--green-accent);
+}
+
+input:required:focus:invalid {
+  border-color: var(--primary-red-accent);
+  background: var(--secondary-red-accent);
+}
+```
+
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/c76ec051-a424-4210-b4a1-801108b870cf)
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/e63a4104-dbae-454b-bb65-afafab4e95b3)
