@@ -100,3 +100,18 @@ const newAdvertisement = {
 ```
 
 Nu werkt de detail pagina zowel met de data uit de API, als de data die lokaal via de website toe gevoegd wordt.
+
+# 📅 24-03-2024 | Leesbare URL door middel van slug
+
+Omdat elk initiatief nu in de link een ID weergeeft, is het lastig om alleen aan de url te zien om welk initiatief het gaat. Daarom heb ik gekeken naar ```slugify``` 
+
+Dit heb ik gedaan door de volgende code toe te voegen aan de ```server.js```: <br>
+```js
+// Zorg ervoor dat de URL leesbaar is door de titel te weergeven in plaats van het ID
+all_advertisements_data.forEach(service => {
+  service.slug = slugify(service.title, { lower: true });
+});
+```
+
+En dan zie je dus dit in je url: <br>
+<img width="635" alt="Screenshot 2024-03-25 at 11 26 51" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/1eedb2f0-8096-4213-870c-5b988a14d9cc">
