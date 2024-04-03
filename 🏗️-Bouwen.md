@@ -134,3 +134,10 @@ Bij een geldig veld, word de achtergrond en de rand groen.
 
 Als je een veld in focus hebt, maar hij is nog niet valid, dan is hij rood.
 <img width="972" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/925ff7ce-c5f8-4ad0-8a2e-ad9e38005fa5">
+
+# 📅 03-04-2024 | Bouwen Detail Pagina
+
+Vandaag heb ik de pagina de detail pagina van elke service/initiatief gebouwd, het is iets anders geworden dan in de schets maar de essentie is hetzelfde!
+
+### Dit is het eindresultaat: <br>
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/fe242dde-3f9f-441b-a1f0-277c1ed6c980)
