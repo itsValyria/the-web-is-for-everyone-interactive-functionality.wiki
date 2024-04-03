@@ -241,4 +241,12 @@ Als je een veld in focus hebt, maar hij is nog niet valid, dan is hij rood.
 
 # 📅 02-04-2024 | Schets Detail Pagina
 
+Ik heb vandaag een schets gemaakt voor de detail pagina van elke service/initiatief!
+
+![image](https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/e83fea22-2a64-4373-acba-fe9383bc918a)
+
 # 📅 02-04-2024 | Bouwen Detail Pagina
+
+Vandaag heb ik de pagina de detail pagina van elke service/initiatief gebouwd, het is iets anders geworden dan in de schets maar de essentie is hetzelfde!
+
+### Dit is het eindresultaat:
