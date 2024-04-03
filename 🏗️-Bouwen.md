@@ -115,3 +115,22 @@ all_advertisements_data.forEach(service => {
 
 En dan zie je dus dit in je url: <br>
 <img width="635" alt="Screenshot 2024-03-25 at 11 26 51" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/1eedb2f0-8096-4213-870c-5b988a14d9cc">
+
+# 📅 25-03-2024 | Slugify the URL voor zelf geposte initiatieven
+
+Helaas ben ik er achter gekomen dat de slug functie niet werkt voor zelf geposte initiatieven middels het contact form. Dit kwam omdat de slug maar één keer gegenereerd werd met de huidige code, bij het opstarten van de server. Ik heb dit opgelost door de volgende code toe te voegen aan de POST method:
+
+```js
+// Genereer een slug voor de nieuwe advertentie
+newAdvertisement.slug = slugify(formData.title, { lower: true });
+```
+
+# 📅 27-03-2024 | Form validation
+
+Om te zorgen dat het formulier duidelijke feedback geeft, heb ik gekeen naar form validation.
+
+Bij een geldig veld, word de achtergrond en de rand groen.
+<img width="972" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/37444f9e-66a8-4e61-aee1-e9392c87cf99">
+
+Als je een veld in focus hebt, maar hij is nog niet valid, dan is hij rood.
+<img width="972" alt="image" src="https://github.com/itsValyria/the-web-is-for-everyone-interactive-functionality/assets/76444716/925ff7ce-c5f8-4ad0-8a2e-ad9e38005fa5">
