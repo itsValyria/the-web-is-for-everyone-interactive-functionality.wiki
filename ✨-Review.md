@@ -29,4 +29,16 @@ Naar aanleiding van deze feedback heb ik de form aangepast! Jeej! Hier een kort 
     </fieldset>
 ```
 
-# 📅 04-04-2024 | Code & Design review met Joost
+# 📅 04-04-2024 | Sprint Review
+
+Vandaag hadden wij de sprint review online met Sophie van de Hallen. 
+
+Ze had voor mij de volgende feedback punten
+* Ziet er goed uit!
+* Styling is duidelijk en fris.
+* Dat de huisstijl kleur terug komt in de afbeeldingen op de website is heel fijn.
+* Misschien kun je naast uitgelichte initiatieven ook de nieuwste initiatieven tonen.
+* Form validation, een datum in het verleden kan natuurlijk niet. (dit punt had ik zelf ook!)
+
+Hier kan ik volgende sprint weer mee veerder! Ook wil ik dan eindelijk de FAQ en Over ons gaan bouwen. Jeej!
+
